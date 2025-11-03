@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather API</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="search-container">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter a city name..."
+        value="London"
+      />
+      <button id="searchBtn">Get Weather</button>
+    </div>
+
+    <div class="container">
+      <div class="card weather">
+        <div class="heading">Current Weather</div>
+        <div class="value">-</div>
+      </div>
+      <div class="card temp">
+        <div class="heading">Temperature</div>
+        <div class="value">-</div>
+      </div>
+    </div>
+
+    <div class="card city">
+      <div class="heading">City</div>
+      <div class="value">-</div>
+    </div>
+  </body>
+</html>
